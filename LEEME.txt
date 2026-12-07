@@ -1,0 +1,62 @@
+LEYENDAS: SUBIR A GITHUB PAGES E INSTALAR COMO APP (Android y iPhone)
+
+1) Subir (una sola vez)
+ - github.com -> New repository -> nombre: leyendas -> Public -> Create.
+ - "uploading an existing file" -> arrastrá TODOS los archivos de esta carpeta
+   (index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, .nojekyll) -> Commit.
+ - Settings -> Pages -> Deploy from a branch -> main / (root) -> Save.
+ - Link: https://TU-USUARIO.github.io/leyendas/   (tarda 1-2 min)
+ - Para actualizar el juego: reemplazá index.html en el repo.
+
+2) Android (sin APK): abrí el link en Chrome -> menú ⋮ -> "Instalar app" / "Agregar a pantalla de inicio".
+   Queda con ícono, a pantalla completa y funciona sin internet.
+   Si querés un APK real: entrá a pwabuilder.com, pegá el link, "Package for stores" -> Android -> Download.
+
+3) iPhone/iPad: abrí el link en Safari -> botón Compartir -> "Agregar a pantalla de inicio".
+   (Un .ipa de verdad necesita una Mac con Xcode y cuenta de Apple Developer de pago.)
+
+
+4) PC (Windows / Mac / Linux): abrí el link en Chrome, Edge, Firefox o Safari. Teclado y mouse, o cualquier mando (Xbox, PlayStation, Switch Pro).
+   En Chrome/Edge también podés instalarlo (ícono de instalar en la barra de direcciones).
+
+5) CONSOLAS (a través del navegador de la consola, sin instalar nada)
+ - PlayStation 5 y Xbox Series S/X: abrí el link en el navegador de la consola. Funciona con el mando de la consola (los botones se muestran con sus nombres: ✕ ○ □ △ en PlayStation; A B X Y en Xbox).
+   En PS5 el navegador está medio escondido: Configuración > Usuarios y cuentas > Vincular otros servicios > Twitter/X o entrá desde un enlace compartido en un mensaje.
+   En Xbox: Microsoft Edge, desde Mis juegos y aplicaciones.
+ - PlayStation 4 y Nintendo Switch / Switch 2: sus navegadores son muy limitados (sin WebGL completo o bloqueados). Si el navegador no alcanza, el juego muestra un aviso en vez de quedarse en negro. No está garantizado que anden.
+ - Un juego "instalable" desde las tiendas de consola (PS Store, Xbox Store, Nintendo eShop) necesita un kit de desarrollo y aprobación de cada empresa; no se puede hacer desde esta carpeta.
+
+6) iPhone/iPad y Android: ya vienen incluidos el modo pantalla completa, bloqueo horizontal, pantalla siempre encendida y audio desbloqueado al primer toque.
+
+--- VERSIÓN FINAL (v65) · lanzamiento 9 de diciembre de 2026 ---
+- AMIGOS: botón en el menú, en la configuración de partida y en el lobby online (sirve para cualquier modo online).
+- Las leyendas nunca mueren: individual, pantalla dividida y online (hasta 8) funcionando; las invitaciones de amigos también sirven para este modo.
+- Subí todos los archivos de esta carpeta a GitHub Pages reemplazando los anteriores.
+- Nota: probado con simulaciones; falta probar en dispositivos reales y con internet real.
+
+--- v66 ---
+- Pantalla de bienvenida y CRÉDITOS de las nueve leyendas (también en el menú y en Ajustes).
+- Guardado automático (al cerrar, cambiar de app y cada 30 s) + COPIA DE SEGURIDAD / RESTAURAR en Ajustes.
+- COMPARTIR LINK en la sala online: el amigo abre el link y entra solo (vos tenés que estar en la sala).
+- CHAT DE VOZ en salas online (botón 🎙️; pide permiso de micrófono).
+
+--- v70 ---
+- Auras legendarias por leyenda en el Vestuario (boton "Aura legendaria" SI/NO en cada una).
+- Texto del menu: las nueve leyendas.
+- La musica baja un poco cuando el chat de voz esta prendido.
+
+--- v72 ---
+- Mateo: 2do estilo Robot. Mati: 2do estilo Armadura. Ramiro: un solo estilo.
+- Tecno Blade: estilo base nuevo; 2do estilo Flelendai.
+- Nombres: Gia Pirme, Tecno Blade.
+
+--- v73 ---
+- 10 emotes nuevos (tecla Y o boton 😀): Dab, Toma la L, Caminata lunar, Baile mercenario, Floss, Caballito, T-pose, Facepalm, Aplauso lento, Robot.
+
+--- v74 ---
+- AMIGOS solo en el menu principal (ahi tambien se cambia el nombre de jugador).
+- LAS LEYENDAS NUNCA MUEREN: un solo boton que pregunta Un jugador / Pantalla dividida / Online.
+
+--- v75 ---
+- Logo nuevo (nueve leyendas) en icono de la app, bienvenida y menu.
+- Instalable como app (manifest) y funciona sin internet tras la primera carga (service worker).
